@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="650" viewBox="0 0 760 650" font-family="sans-serif">
+<title>Schaltplan: Gabel-Lichtschranke TCST 2103 am Arduino</title>
+<rect width="760" height="650" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="2.5">
+<rect x="580" y="40" width="140" height="360" rx="8" fill="#e3f2f3"/>
+<text x="665" y="225" font-size="20" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">Arduino</text>
+<circle cx="580" cy="70" r="5" fill="#fff"/>
+<text x="594" y="76" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">5V</text>
+<circle cx="580" cy="200" r="5" fill="#fff"/>
+<text x="594" y="206" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">D2</text>
+<circle cx="580" cy="380" r="5" fill="#fff"/>
+<text x="594" y="386" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">GND</text>
+<polyline points="190,70 575,70"/>
+<polyline points="190,380 575,380"/>
+<circle cx="430" cy="70" r="4.5" fill="#000" stroke="none"/>
+<circle cx="430" cy="380" r="4.5" fill="#000" stroke="none"/>
+<polyline points="190,70 190,95"/>
+<rect x="176" y="95" width="28" height="70" fill="#fff"/>
+<polyline points="190,165 190,270"/>
+<text x="166" y="126" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">R1</text>
+<text x="166" y="148" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">220 Ω</text>
+<polygon points="172,270 208,270 190,300" fill="#fff"/>
+<polyline points="172,300 208,300"/>
+<polyline points="190,300 190,380"/>
+<polyline points="220,274 265,274"/>
+<polygon points="265.0,274.0 254.9,269.7 254.9,278.3" fill="#000" stroke="none"/>
+<polyline points="220,296 265,296"/>
+<polygon points="265.0,296.0 254.9,291.7 254.9,300.3" fill="#000" stroke="none"/>
+<polyline points="430,70 430,95"/>
+<rect x="416" y="95" width="28" height="70" fill="#fff"/>
+<polyline points="430,165 430,255 430,265 398,281"/>
+<text x="454" y="126" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">R2</text>
+<text x="454" y="148" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">10 kΩ</text>
+<circle cx="430" cy="200" r="4.5" fill="#000" stroke="none"/>
+<polyline points="430,200 575,200"/>
+<line x1="398" y1="265" x2="398" y2="315" stroke-width="6"/>
+<polyline points="398,299 427,314"/>
+<polygon points="427.0,314.0 420.0,305.5 416.0,313.2" fill="#000" stroke="none"/>
+<polyline points="427,314 430,315 430,380"/>
+<rect x="100" y="232" width="380" height="116" rx="10" fill="none" stroke-dasharray="9 6"/>
+<text x="310" y="340" font-size="18" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">TCST 2103</text>
+<circle cx="190" cy="232" r="5" fill="#fff"/>
+<text x="176" y="224" font-size="20" text-anchor="end" font-weight="bold" fill="#000" stroke="none">+</text>
+<circle cx="190" cy="348" r="5" fill="#fff"/>
+<text x="176" y="370" font-size="20" text-anchor="end" font-weight="bold" fill="#000" stroke="none">E</text>
+<circle cx="430" cy="232" r="5" fill="#fff"/>
+<text x="416" y="224" font-size="20" text-anchor="end" font-weight="bold" fill="#000" stroke="none">+</text>
+<circle cx="430" cy="348" r="5" fill="#fff"/>
+<text x="416" y="370" font-size="20" text-anchor="end" font-weight="bold" fill="#000" stroke="none">D</text>
+<text x="40" y="450" font-size="18" text-anchor="start" font-weight="bold" fill="#000" stroke="none">Anschlüsse am Bauteil (von oben gesehen):</text>
+<rect x="150" y="470" width="420" height="130" rx="30" fill="#eee"/>
+<circle cx="185" cy="535" r="14" fill="#fff"/><circle cx="535" cy="535" r="14" fill="#fff"/>
+<rect x="230" y="470" width="100" height="130" fill="#ccc"/><rect x="390" y="470" width="100" height="130" fill="#ccc"/>
+<circle cx="260" cy="505" r="5" fill="#fff"/>
+<text x="288" y="513" font-size="24" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">+</text>
+<circle cx="260" cy="565" r="5" fill="#fff"/>
+<text x="288" y="573" font-size="24" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">E</text>
+<circle cx="420" cy="505" r="5" fill="#fff"/>
+<text x="448" y="513" font-size="24" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">D</text>
+<circle cx="420" cy="565" r="5" fill="#fff"/>
+<text x="448" y="573" font-size="24" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">+</text>
+<text x="280" y="626" font-size="16" text-anchor="middle" font-weight="normal" fill="#000" stroke="none">Sender (IR-LED)</text>
+<text x="440" y="626" font-size="16" text-anchor="middle" font-weight="normal" fill="#000" stroke="none">Empfänger</text>
+</g>
+</svg>
