@@ -1,3 +1,5 @@
+// minimal Beispiel für die Gabel-Lichtschranke TCST 2103.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int inputPin = 2; // change this to the digital input pin you want to read
 
