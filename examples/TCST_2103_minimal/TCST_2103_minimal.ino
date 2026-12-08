@@ -4,7 +4,7 @@
 int inputPin = 2; // change this to the digital input pin you want to read
 
 void setup() {
-  Serial.begin(9600); 
+  Serial.begin(115200); 
   pinMode(inputPin, INPUT); // set the input pin as an input
 }
 

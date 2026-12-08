@@ -9,5 +9,5 @@ Die Lichtschranke erkennt, ob etwas in der Gabel ist.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - `Input is HIGH` oder `Input is LOW`
