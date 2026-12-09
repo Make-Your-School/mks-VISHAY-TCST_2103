@@ -1,5 +1,6 @@
 // minimal Beispiel für die Gabel-Lichtschranke TCST 2103.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-VISHAY-TCST_2103
 
 // Pin, an dem der Empfänger der Lichtschranke angeschlossen ist
 const int schrankePin = 2;
