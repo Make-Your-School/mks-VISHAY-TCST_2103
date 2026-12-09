@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("TCST_2103_minimal.ino");
+    Serial.println("Lichtschranke-minimal.ino");
 
     // die Lichtschranke ist ein Eingang
     pinMode(schrankePin, INPUT);
